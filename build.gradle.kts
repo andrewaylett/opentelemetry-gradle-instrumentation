@@ -24,7 +24,7 @@ dependencies {
   implementation("io.opentelemetry.semconv:opentelemetry-semconv:1.23.1-alpha")
   implementation("org.slf4j:slf4j-api:2.0.9")
 
-  compileOnly("net.bytebuddy:byte-buddy:1.14.10")
+  compileOnly("net.bytebuddy:byte-buddy:1.18.17-jdk5")
 
   compileOnly("io.opentelemetry:opentelemetry-sdk-extension-autoconfigure-spi")
   compileOnly("io.opentelemetry.instrumentation:opentelemetry-instrumentation-api")
