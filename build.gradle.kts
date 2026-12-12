@@ -3,7 +3,7 @@
 plugins {
   `java-library`
   `jvm-test-suite`
-  id("eu.aylett.conventions") version "0.3.0"
+  id("eu.aylett.conventions") version "0.7.1"
   id("eu.aylett.plugins.version") version "0.3.0"
 }
 
